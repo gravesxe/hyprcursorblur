@@ -1,0 +1,12 @@
+[repository]
+name = "hyprcursorblur"
+authors = ["gravesxe"]
+commit_pins = []
+
+[cursorblur]
+description = "motion blur for the mouse cursor (port of CursorMotionBlur)"
+authors = ["gravesxe"]
+output = "out/cursorblur.so"
+build = [
+    "make all",
+]

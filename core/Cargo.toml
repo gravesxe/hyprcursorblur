@@ -1,0 +1,21 @@
+[package]
+name = "cursorblur-core"
+version = "0.1.0"
+edition = "2021"
+description = "Cursor motion blur engine for the hyprcursorblur Hyprland plugin"
+license = "Unlicense"
+publish = false
+
+[lib]
+name = "cursorblur_core"
+crate-type = ["staticlib", "rlib"]
+
+[dependencies]
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+debug = false
+# keep unwinding: every FFI entry point catches panics so one can never take the compositor down
+panic = "unwind"
