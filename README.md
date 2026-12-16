@@ -6,9 +6,9 @@ quickly, it leaves a short, fading trail of copies of itself. Slow movements sta
 This is a Hyprland port of [CursorMotionBlur](https://github.com/sidlikesgrapess/CursorMotionBlur) by sidlikesgrapess,
 a Windows tray app. The blur logic is a direct port of its engine, rewritten in Rust.
 
-<video src="demo.webm" controls muted loop width="100%">
-  <a href="demo.webm">Watch the demo</a>
-</video>
+![hyprcursorblur demo](demo.gif)
+
+[Full quality video](demo.webm)
 
 ## Requirements
 
