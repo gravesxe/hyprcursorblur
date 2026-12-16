@@ -8,8 +8,6 @@ a Windows tray app. The blur logic is a direct port of its engine, rewritten in 
 
 ![hyprcursorblur demo](demo.gif)
 
-[Full quality video](demo.webm)
-
 ## Requirements
 
 - **Hyprland 0.57** with the **Lua config** (`hyprland.lua`). The legacy hyprlang config is untested.
